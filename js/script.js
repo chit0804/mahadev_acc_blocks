@@ -83,7 +83,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const message = contactForm.message.value.trim();
 
       const text = `Hi Mahadev ACC Blocks, I'm ${name} (${phone}). ${message}`;
-      const url = `https://wa.me/919558087092?text=${encodeURIComponent(text)}`;
+      const url = `https://wa.me/919023587092?text=${encodeURIComponent(text)}`;
       window.open(url, '_blank', 'noopener');
     });
   }
